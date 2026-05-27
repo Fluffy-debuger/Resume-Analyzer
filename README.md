@@ -67,15 +67,15 @@ Resume-Analyzer/
 
 ## Home Page
 
-![Home Page](sample\sample01.png)
+![Home Page](sample/sample01.png)
 
 ## Resume Analysis
 
-![Analysis](sample\sample02.png)
+![Analysis](sample/sample02.png)
 
 ## Cover Letter Generator
 
-![Cover Letter](sample\sample03.png)
+![Cover Letter](sample/sample03.png)
 
 ---
 
